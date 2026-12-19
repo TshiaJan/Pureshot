@@ -1,5 +1,7 @@
 # PureShot
 
+email tshiajan@gail.com
+
 A photo editor for iPhone and Android that makes pictures look clean and true to
 how your eye sees them - plus AdMob advertising built in, so the app can earn from
 day one.
